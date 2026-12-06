@@ -1,0 +1,6 @@
+{
+  "executors": {
+    "claude@laptop": { "areas": ["*"], "tier": "build", "ship": false, "max_workers": 2 },
+    "helper@server": { "areas": ["marketing", "ops"], "tier": "read", "ship": false, "max_workers": 1 }
+  }
+}

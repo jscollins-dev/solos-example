@@ -1,0 +1,10 @@
+{
+  "name": "bakery",
+  "title": "Corner Bakery (example)",
+  "job_prefix": "B",
+  "core": "0.1.0",
+  "format": 1,
+  "owner": "sam",
+  "areas": ["sales", "marketing", "ops", "finance"],
+  "digest_to_model": false
+}
