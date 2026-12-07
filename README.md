@@ -17,8 +17,8 @@ config-example/     a matching solos-config, so the walk-through below runs on y
 You need Node 22 or later and git. Clone the `solos` core and this repo next to each other:
 
 ```sh
-git clone <solos core URL> ~/solos/core
-git clone <this repo's URL> ~/solos/example
+git clone https://github.com/jscollins-dev/solos.git ~/solos/core
+git clone https://github.com/jscollins-dev/solos-example.git ~/solos/example
 alias solos="node ~/solos/core/cli/solos.mjs"
 ```
 
