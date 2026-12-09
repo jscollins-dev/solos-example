@@ -2,7 +2,7 @@
   "name": "bakery",
   "title": "Corner Bakery (example)",
   "job_prefix": "B",
-  "core": "0.6.1",
+  "core": "0.7.0",
   "format": 1,
   "owner": "sam",
   "areas": [
